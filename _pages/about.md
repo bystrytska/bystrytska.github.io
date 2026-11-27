@@ -23,5 +23,3 @@ latest_posts:
 I study the role of social media in mediatization and the co-construction of contemporary warfare. I am also interested in strategic military communication and the military's use of social media in times of war.
 
 My professional background is rooted in journalism in Ukraine, as well as communication work with governmental and international environmental organizations. I was a Fulbright Fellow (2020–2022) and a Smithsonian Institution Research Fellow (2022).
-
-If you want to support independent media in Ukraine, [support Hromadske](https://community.hromadske.ua/en/).
