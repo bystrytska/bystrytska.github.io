@@ -6,7 +6,8 @@ nav: true
 nav_order: 4
 ---
 
-[Download CV (PDF)]({{ '/assets/pdf/Bystrytska_CV.pdf' | relative_url }})
+<!-- To offer a PDF: upload it to assets/pdf/Bystrytska_CV.pdf and remove the comment marks around the next line. -->
+<!-- [Download CV (PDF)]({{ '/assets/pdf/Bystrytska_CV.pdf' | relative_url }}) -->
 
 ### Education
 

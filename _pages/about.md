@@ -6,7 +6,7 @@ subtitle: PhD Candidate, Journalism & Media Studies, <a href='https://www.rutger
 
 profile:
   align: right
-  image: # add your photo to assets/img/ and write its file name here, e.g. prof_pic.jpg
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
 
