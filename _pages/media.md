@@ -16,9 +16,9 @@ I write about contemporary warfare and media, with a focus on Ukraine.
 
 ### Journalism
 
-- **Editor-in-Chief**, 1.zt.ua (First Zhytomyr Information Portal), 2010–2015
+- **Editor-in-Chief**, 1.zt.ua (First Zhytomyr Information Platform), 2010–2014
 - **Journalist**, _Gazeta Polska_, Record-FM radio, and local TV news, 2004–2009
-- **Editor**, university newspaper _Universum_, 2006–2008
+- **Editor-in-Chief**, university newspaper _Universum_, 2006–2008
 
 <!-- Add interviews, op-eds and media appearances here, for example:
 ### In the media
